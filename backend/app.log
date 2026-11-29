@@ -3110,3 +3110,139 @@
 [[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b09a415913e70241162ee92 204 - 2.159 ms
 [[32minfo[39m] GET /api/v1/renewals/customer/6b09a415913e70241162ee92 304 - 139.376 ms
 [[32minfo[39m] GET /api/v1/renewals/customer/6b09a415913e70241162ee92 304 - 151.023 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[31merror[39m] Error: User not found
+    at Object.resetPassword (/home/rabbi/_Dev_Folder/NigerToday/backend/src/services/auth.service.js:54:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async /home/rabbi/_Dev_Folder/NigerToday/backend/src/controllers/auth.controller.js:153:3
+[[31merror[39m] POST /api/v1/auth/reset-password 404 - 373.600 ms - message: User not found
+[[32minfo[39m] Connected to email server
+[[31merror[39m] Error: Please verify your email first
+    at Object.resetPassword (/home/rabbi/_Dev_Folder/NigerToday/backend/src/services/auth.service.js:58:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async /home/rabbi/_Dev_Folder/NigerToday/backend/src/controllers/auth.controller.js:153:3
+[[31merror[39m] POST /api/v1/auth/reset-password 400 - 85.631 ms - message: Please verify your email first
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 11.097 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 1.437 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 339.369 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 489.984 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 4.997 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 146.399 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 120.435 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/logout 204 - 0.566 ms
+[[32minfo[39m] POST /api/v1/auth/logout 200 - 157.173 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/login 204 - 1.665 ms
+[[32minfo[39m] POST /api/v1/auth/login 200 - 438.133 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 2.172 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 195.414 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.393 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.409 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 147.098 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 500.169 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.750 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.463 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 159.108 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.389 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 168.837 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 6.009 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 133.436 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 571.068 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.349 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.415 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 145.693 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 138.860 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/logout 204 - 1.465 ms
+[[32minfo[39m] POST /api/v1/auth/logout 200 - 137.441 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/login 204 - 4.130 ms
+[[32minfo[39m] POST /api/v1/auth/login 200 - 377.888 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 1.003 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 171.627 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.417 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.429 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 111.999 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 123.591 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 5.142 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 1.113 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 2.883 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 2.203 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 269.905 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 131.806 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 698.576 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 123.261 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 122.709 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 137.428 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b0866cb1520fb1f9ebf161c 204 - 0.343 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b0866cb1520fb1f9ebf161c 204 - 2.181 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b0866cb1520fb1f9ebf161c 304 - 124.688 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b0866cb1520fb1f9ebf161c 304 - 108.650 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6afc24324ea47b761603d64e 204 - 0.263 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6afc24324ea47b761603d64e 304 - 113.396 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6afc24324ea47b761603d64e 304 - 134.525 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.257 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.252 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 135.527 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 99.668 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b09a415913e70241162ee92 204 - 0.282 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b09a415913e70241162ee92 204 - 0.291 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b09a415913e70241162ee92 304 - 100.667 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b09a415913e70241162ee92 304 - 115.746 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 204 - 0.239 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 204 - 0.279 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 200 - 121.825 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 304 - 137.101 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.260 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 1.083 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 130.876 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 115.389 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6af7d441cd3d9e19a5815633 204 - 0.308 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6af7d441cd3d9e19a5815633 204 - 0.229 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6af7d441cd3d9e19a5815633 200 - 107.472 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6af7d441cd3d9e19a5815633 304 - 107.884 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 7.453 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 5.738 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 158.961 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 109.405 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 109.540 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 107.148 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 0.459 ms
+[[32minfo[39m] POST /api/v1/customer/create 201 - 291.432 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/new 204 - 1.617 ms
+[[32minfo[39m] POST /api/v1/renewals/new 201 - 265.446 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.679 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 144.165 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.271 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.273 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 163.730 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 118.879 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.248 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 117.151 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 108.063 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b0bea87249fe57fc41daaf7 204 - 0.235 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b0bea87249fe57fc41daaf7 204 - 0.227 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b0bea87249fe57fc41daaf7 200 - 123.898 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b0bea87249fe57fc41daaf7 304 - 115.213 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 204 - 0.227 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 304 - 104.326 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6af92b74e6aa9fe3de753099 304 - 143.635 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.280 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.216 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 110.821 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 156.836 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 1.127 ms
+[[32minfo[39m] POST /api/v1/customer/create 201 - 165.844 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/new 204 - 0.183 ms
+[[32minfo[39m] POST /api/v1/renewals/new 201 - 279.062 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.267 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 143.643 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b0beaed249fe57fc41dab25 204 - 0.234 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b0beaed249fe57fc41dab25 200 - 108.413 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b0beaed249fe57fc41dab25 304 - 112.712 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/6b0beaed249fe57fc41dab25/reminder 204 - 0.951 ms
+[[32minfo[39m] POST /api/v1/customer/6b0beaed249fe57fc41dab25/reminder 200 - 5148.223 ms

@@ -80,6 +80,12 @@ function CustomerDetailsContent() {
     (Number.isNaN(expiryDate.getTime())
       ? 0
       : Math.ceil((expiryDate.setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 86400000));
+  const timeRemainingColor =
+    daysLeft > 10
+      ? "text-emerald-600 bg-emerald-500"
+      : daysLeft <= 3
+        ? "text-rose-600 bg-rose-500"
+        : "text-amber-600 bg-amber-500";
   const rawDuration = customerRecord?.duration;
   const duration = rawDuration
     ? Number.isFinite(Number(rawDuration))
@@ -273,11 +279,11 @@ function CustomerDetailsContent() {
         {/* ===== MOBILE: Time remaining card ===== */}
         <div className="md:hidden bg-white rounded-2xl border border-slate-100 p-4 shadow-sm">
           <p className="text-xs text-slate-500 mb-1">Time remaining</p>
-          <p className="text-2xl font-black text-amber-600 tracking-tight mb-3">
+          <p className={`text-2xl font-black ${timeRemainingColor.split(" ")[0]} tracking-tight mb-3`}>
             {customer.daysLeft} days left
           </p>
           <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-            <div className="bg-amber-500 h-full rounded-full" style={{ width: "85%" }} />
+            <div className={`${timeRemainingColor.split(" ")[1]} h-full rounded-full`} style={{ width: "85%" }} />
           </div>
         </div>
 
@@ -333,13 +339,13 @@ function CustomerDetailsContent() {
 
               <div className="space-y-2">
                 <div className="flex justify-between items-baseline">
-                  <span className="text-3xl font-black text-amber-500 tracking-tight">
+                  <span className={`text-3xl font-black ${timeRemainingColor.split(" ")[0]} tracking-tight`}>
                     {customer.daysLeft} days left
                   </span>
                   <span className="text-xs font-medium text-slate-500">Expires {customer.expiresDate}</span>
                 </div>
                 <div className="w-full bg-slate-100 h-3 rounded-full overflow-hidden">
-                  <div className="bg-amber-500 h-full rounded-full w-[95%]" />
+                  <div className={`${timeRemainingColor.split(" ")[1]} h-full rounded-full w-[95%]`} />
                 </div>
                 <div className="flex justify-between text-[11px] text-slate-400 font-medium">
                   <span>{customer.startDate}</span>
