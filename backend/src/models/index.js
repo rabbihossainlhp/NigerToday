@@ -15,3 +15,4 @@ module.exports.Customer = require("./customer.model");
 module.exports.Renewal = require("./renewal.model");
 
 module.exports.Settings = require("./settings.model");
+module.exports.ReminderLog = require("./reminderLog.model");

@@ -3246,3 +3246,17 @@
 [[32minfo[39m] GET /api/v1/renewals/customer/6b0beaed249fe57fc41dab25 304 - 112.712 ms
 [[32minfo[39m] OPTIONS /api/v1/customer/6b0beaed249fe57fc41dab25/reminder 204 - 0.951 ms
 [[32minfo[39m] POST /api/v1/customer/6b0beaed249fe57fc41dab25/reminder 200 - 5148.223 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.110:3001
+[[32minfo[39m] Connected to email server
