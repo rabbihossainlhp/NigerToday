@@ -1,7 +1,8 @@
 const { runRenewalReminderJob } = require("../jobs/renewalReminder.job");
+const config = require("../config/config");
 
 const renewalReminder = async (req, res, next) => {
-  const secret = process.env.CRON_SECRET;
+  const secret = config.cronSecret;
 
   if (!secret || req.get("authorization") !== `Bearer ${secret}`) {
     return res.sendStatus(401);
@@ -13,10 +14,8 @@ const renewalReminder = async (req, res, next) => {
   } catch (error) {
     return next(error);
   }
-}
-
-
+};
 
 module.exports = {
-    renewalReminder
-}
+  renewalReminder,
+};

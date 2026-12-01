@@ -8,6 +8,7 @@ const envVarsSchema = Joi.object()
   .keys({
     NODE_ENV: Joi.string().valid('production', 'development', 'test').required(),
     PORT: Joi.number().default(3000),
+    CRON_SECRET: Joi.string().min(16).description('secret for authenticating scheduled cron requests'),
     FRONTEND_URL: Joi.string()
       .uri({ scheme: ['http', 'https'] })
       .description('deployed frontend origin allowed by CORS'),
@@ -38,6 +39,7 @@ if (error) {
 module.exports = {
   env: envVars.NODE_ENV,
   port: envVars.PORT,
+  cronSecret: envVars.CRON_SECRET,
   cors: {
     allowedOrigins: [
       envVars.FRONTEND_URL ? new URL(envVars.FRONTEND_URL).origin : null,

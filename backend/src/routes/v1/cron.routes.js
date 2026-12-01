@@ -1,6 +1,5 @@
 const express = require("express");
-const { runRenewalReminderJob } = require("../../jobs/renewalReminder.job");
-const {cronController} = require("../../controllers");
+const { cronController } = require("../../controllers");
 
 const router = express.Router();
 
