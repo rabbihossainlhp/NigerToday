@@ -106,7 +106,7 @@ const createEmailTemplate = ({
 
 const sendEmail = async (to, subject, html, text) => {
   const msg = { from: config.email.from, to, subject, html, text };
-  await transport.sendMail(msg);
+  return transport.sendMail(msg);
 };
 
 const sendEmailVerification = async (to, otp, fullName) => {
@@ -164,7 +164,7 @@ const sendReminderEmail = async (to, messageBody) => {
     content: messageBody,
     notice: "This message was sent by your NigerToday service provider.",
   });
-  await sendEmail(to, subject, html, messageBody);
+  return sendEmail(to, subject, html, messageBody);
 };
 
 module.exports = {

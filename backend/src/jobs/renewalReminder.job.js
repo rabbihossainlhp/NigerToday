@@ -96,13 +96,27 @@ async function runRenewalReminderJob(now = new Date()) {
     if (!log) continue;
 
     try {
-      await sendReminderEmail(customer.email, reminder.message);
+      const delivery = await sendReminderEmail(customer.email, reminder.message);
+      const recipient = customer.email.trim().toLowerCase();
+      const wasAccepted = delivery.accepted.some(
+        (address) => String(address).toLowerCase() === recipient,
+      );
+      const wasRejected = delivery.rejected.some(
+        (address) => String(address).toLowerCase() === recipient,
+      );
+
+      if (!wasAccepted || wasRejected) {
+        throw new Error("SMTP server did not accept the reminder recipient.");
+      }
+
       await ReminderLog.findByIdAndUpdate(log._id, {
         $set: { status: "sent", sentAt: new Date() },
         $unset: { error: 1 },
       });
       sentCount += 1;
-      logger.info(`Sent ${reminder.type} renewal reminder to customer ${customer._id}`);
+      logger.info(
+        `SMTP accepted ${reminder.type} renewal reminder for customer ${customer._id}; messageId=${delivery.messageId}`,
+      );
     } catch (error) {
       await ReminderLog.findByIdAndUpdate(log._id, {
         $set: { status: "failed", error: error.message },
