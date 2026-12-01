@@ -7,7 +7,9 @@ const cors = require("cors");
 const passport = require("passport");
 const httpStatus = require("http-status");
 const status = require("express-status-monitor");
+const connectDatabase = require("./config/database");
 const config = require("./config/config");
+const logger = require("./config/logger");
 const morgan = require("./config/morgan");
 const { jwtStrategy } = require("./config/passport");
 const { authLimiter } = require("./middlewares/rateLimiter");
@@ -58,7 +60,19 @@ if (config.env === "production") {
 app.use(status());
 
 // v1 api routes
-app.use("/api/v1", routes);
+app.use(
+  "/api/v1",
+  async (req, res, next) => {
+    try {
+      await connectDatabase();
+      next();
+    } catch (error) {
+      logger.error(`MongoDB connection failed: ${error.message}`);
+      next(new ApiError(httpStatus.SERVICE_UNAVAILABLE, "Database unavailable"));
+    }
+  },
+  routes,
+);
 
 //testing API is alive
 app.get("/test", (req, res) => {

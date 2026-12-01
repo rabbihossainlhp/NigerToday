@@ -1,36 +1,13 @@
-const mongoose = require("mongoose");
 const app = require("./app");
 const config = require("./config/config");
 const logger = require("./config/logger");
+const connectDatabase = require("./config/database");
 const { startRenewalReminderJob } = require("./jobs/renewalReminder.job");
 
 // My Local IP Address
 const myIp = process.env.BACKEND_IP;
 
 let server;
-mongoose.connect(config.mongoose.url, config.mongoose.options).then(() => {
-  logger.info("Connected to MongoDB");
-  startRenewalReminderJob();
-  server = app.listen(config.port, myIp, () => {
-    // logger.info(`Listening to port ${config.port}`);
-    logger.info(`Listening to ip http://${myIp}:${config.port}`);
-  });
-
-  //initializing socket io
-  const socketIo = require("socket.io");
-  const socketIO = require("./utils/socketIO");
-  const io = socketIo(server, {
-    cors: {
-      origin: "*"
-    },
-  });
-
-  socketIO(io);
-
-  global.io = io;
-
-});
-
 const exitHandler = () => {
   if (server) {
     server.close(() => {
@@ -50,9 +27,33 @@ const unexpectedErrorHandler = (error) => {
 process.on("uncaughtException", unexpectedErrorHandler);
 process.on("unhandledRejection", unexpectedErrorHandler);
 
-process.on("SIGTERM", () => {
-  logger.info("SIGTERM received");
-  if (server) {
-    server.close();
-  }
-});
+if (process.env.VERCEL) {
+  module.exports = app;
+} else {
+  connectDatabase()
+    .then(() => {
+      startRenewalReminderJob();
+      server = app.listen(config.port, myIp, () => {
+        logger.info(`Listening to ip http://${myIp}:${config.port}`);
+      });
+
+      const socketIo = require("socket.io");
+      const socketIO = require("./utils/socketIO");
+      const io = socketIo(server, {
+        cors: {
+          origin: "*",
+        },
+      });
+
+      socketIO(io);
+      global.io = io;
+    })
+    .catch(unexpectedErrorHandler);
+
+  process.on("SIGTERM", () => {
+    logger.info("SIGTERM received");
+    if (server) {
+      server.close();
+    }
+  });
+}
