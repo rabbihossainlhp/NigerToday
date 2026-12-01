@@ -45,6 +45,8 @@ app.use(compression());
 
 // enable CORS for the deployed frontend and local development
 const corsOptions = {
+  methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Authorization", "Content-Type"],
   origin(origin, callback) {
     callback(null, !origin || config.cors.allowedOrigins.includes(origin));
   },

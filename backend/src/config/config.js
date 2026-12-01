@@ -43,9 +43,10 @@ module.exports = {
   cors: {
     allowedOrigins: [
       envVars.FRONTEND_URL ? new URL(envVars.FRONTEND_URL).origin : null,
+      'https://nigertodaysubscriptionmanager.vercel.app',
       ...(envVars.NODE_ENV === 'development'
         ? ['http://localhost:3000', 'http://localhost:3001']
-        : ['https://nigertodaysubscriptionmanager.vercel.app']),
+        : []),
     ].filter(Boolean),
   },
   mongoose: {
