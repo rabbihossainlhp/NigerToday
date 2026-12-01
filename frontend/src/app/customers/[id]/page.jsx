@@ -80,6 +80,23 @@ function CustomerDetailsContent() {
     (Number.isNaN(expiryDate.getTime())
       ? 0
       : Math.ceil((expiryDate.setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 86400000));
+  const subscriptionStartDate = new Date(startDate);
+  const totalSubscriptionDays =
+    Number.isNaN(subscriptionStartDate.getTime()) || Number.isNaN(expiryDate.getTime())
+      ? 0
+      : Math.round(
+          (Date.UTC(expiryDate.getFullYear(), expiryDate.getMonth(), expiryDate.getDate()) -
+            Date.UTC(
+              subscriptionStartDate.getFullYear(),
+              subscriptionStartDate.getMonth(),
+              subscriptionStartDate.getDate(),
+            )) /
+            86400000,
+        );
+  const progressPercent =
+    totalSubscriptionDays > 0
+      ? Math.round(Math.min(100, Math.max(0, (daysLeft / totalSubscriptionDays) * 100)))
+      : 0;
   const timeRemainingColor =
     daysLeft > 10
       ? "text-emerald-600 bg-emerald-500"
@@ -283,7 +300,10 @@ function CustomerDetailsContent() {
             {customer.daysLeft} days left
           </p>
           <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-            <div className={`${timeRemainingColor.split(" ")[1]} h-full rounded-full`} style={{ width: "85%" }} />
+            <div
+              className={`${timeRemainingColor.split(" ")[1]} h-full rounded-full transition-[width] duration-500`}
+              style={{ width: `${progressPercent}%` }}
+            />
           </div>
         </div>
 
@@ -345,7 +365,10 @@ function CustomerDetailsContent() {
                   <span className="text-xs font-medium text-slate-500">Expires {customer.expiresDate}</span>
                 </div>
                 <div className="w-full bg-slate-100 h-3 rounded-full overflow-hidden">
-                  <div className={`${timeRemainingColor.split(" ")[1]} h-full rounded-full w-[95%]`} />
+                  <div
+                    className={`${timeRemainingColor.split(" ")[1]} h-full rounded-full transition-[width] duration-500`}
+                    style={{ width: `${progressPercent}%` }}
+                  />
                 </div>
                 <div className="flex justify-between text-[11px] text-slate-400 font-medium">
                   <span>{customer.startDate}</span>
