@@ -80,6 +80,12 @@ function CustomerDetailsContent() {
     (Number.isNaN(expiryDate.getTime())
       ? 0
       : Math.ceil((expiryDate.setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 86400000));
+  const timeRemainingLabel =
+    daysLeft <= 0
+      ? daysLeft === 0
+        ? "Expired today"
+        : `Expired ${Math.abs(daysLeft)} ${Math.abs(daysLeft) === 1 ? "day" : "days"} ago`
+      : `${daysLeft} ${daysLeft === 1 ? "day" : "days"} left`;
   const subscriptionStartDate = new Date(startDate);
   const totalSubscriptionDays =
     Number.isNaN(subscriptionStartDate.getTime()) || Number.isNaN(expiryDate.getTime())
@@ -297,7 +303,7 @@ function CustomerDetailsContent() {
         <div className="md:hidden bg-white rounded-2xl border border-slate-100 p-4 shadow-sm">
           <p className="text-xs text-slate-500 mb-1">Time remaining</p>
           <p className={`text-2xl font-black ${timeRemainingColor.split(" ")[0]} tracking-tight mb-3`}>
-            {customer.daysLeft} days left
+            {timeRemainingLabel}
           </p>
           <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
             <div
@@ -360,7 +366,7 @@ function CustomerDetailsContent() {
               <div className="space-y-2">
                 <div className="flex justify-between items-baseline">
                   <span className={`text-3xl font-black ${timeRemainingColor.split(" ")[0]} tracking-tight`}>
-                    {customer.daysLeft} days left
+                    {timeRemainingLabel}
                   </span>
                   <span className="text-xs font-medium text-slate-500">Expires {customer.expiresDate}</span>
                 </div>

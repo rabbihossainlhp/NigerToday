@@ -44,14 +44,14 @@ export default function ExpiredPage() {
         {/* ================= DESKTOP TABLE (Hidden on Mobile) ================= */}
         <div className="hidden md:block bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs">
+            <table className="w-full min-w-[760px] text-left text-xs">
               <thead>
                 <tr className="border-b border-slate-100 text-slate-400 uppercase tracking-wider font-semibold">
                   <th className="py-3 px-3">Customer</th>
                   <th className="py-3 px-3">Phone</th>
                   <th className="py-3 px-3">Expired On</th>
                   <th className="py-3 px-3">Status</th>
-                  <th className="py-3 px-3 text-right">Actions</th>
+                  <th className="w-[240px] py-3 px-3 text-right">Actions</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
@@ -72,14 +72,31 @@ export default function ExpiredPage() {
                       <td className="py-4 px-3">
                         <StatusBadge className="bg-rose-50 text-rose-700 border-rose-200" dot>{c.badge}</StatusBadge>
                       </td>
-                      <td className="py-4 px-3 text-right space-x-2">
-                        <Button size="sm" onClick={() => { setSelectedCustomer(c); setModal("renew"); }}>
-                          <RefreshCw size={14} />
-                          Renew
-                        </Button>
-                        <Button variant="secondary" size="sm" onClick={() => { setSelectedCustomer(c); setModal("reminder"); }}>
-                          Message
-                        </Button>
+                      <td className="py-4 px-3">
+                        <div className="flex flex-wrap justify-end gap-2">
+                          <Button
+                            size="sm"
+                            className="min-w-[104px]"
+                            onClick={() => {
+                              setSelectedCustomer(c);
+                              setModal("renew");
+                            }}
+                          >
+                            <RefreshCw size={14} />
+                            Renew
+                          </Button>
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            className="min-w-[104px]"
+                            onClick={() => {
+                              setSelectedCustomer(c);
+                              setModal("reminder");
+                            }}
+                          >
+                            Message
+                          </Button>
+                        </div>
                       </td>
                     </tr>
                   ))

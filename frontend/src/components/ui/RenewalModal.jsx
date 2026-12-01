@@ -30,6 +30,13 @@ export default function RenewalModal({ customer, onClose, onConfirm }) {
     day: "numeric",
     year: "numeric",
   });
+  const daysLeft = customer.daysLeft ?? 3;
+  const timeRemainingLabel =
+    daysLeft <= 0
+      ? daysLeft === 0
+        ? "Expired today"
+        : `Expired ${Math.abs(daysLeft)} ${Math.abs(daysLeft) === 1 ? "day" : "days"} ago`
+      : `${daysLeft} ${daysLeft === 1 ? "day" : "days"} left`;
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm">
@@ -58,7 +65,7 @@ export default function RenewalModal({ customer, onClose, onConfirm }) {
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1.5 text-xs font-semibold text-amber-700">
             <span className="h-1.5 w-1.5 rounded-full bg-amber-500"></span>
-            {customer.daysLeft || 3} days left
+            {timeRemainingLabel}
           </span>
         </div>
 
