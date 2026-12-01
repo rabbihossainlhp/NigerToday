@@ -3297,3 +3297,29 @@
 [[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.315 ms
 [[32minfo[39m] GET /api/v1/dashboard/stats 304 - 235.353 ms
 [[32minfo[39m] GET /api/v1/dashboard/stats 304 - 199.486 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 8.427 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 1.386 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 359.376 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 250.152 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.425 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 245.109 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 940.909 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.505 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.409 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 231.853 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 304 - 226.401 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.645 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.287 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 191.424 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 120.861 ms
+[[32minfo[39m] OPTIONS /api/v1/users/self/in 204 - 0.302 ms
+[[32minfo[39m] OPTIONS /api/v1/users/self/in 204 - 0.331 ms
+[[32minfo[39m] GET /api/v1/users/self/in 200 - 163.695 ms
+[[32minfo[39m] GET /api/v1/users/self/in 304 - 203.461 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.379 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 174.312 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 304 - 261.454 ms

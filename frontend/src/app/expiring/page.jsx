@@ -98,14 +98,14 @@ export default function ExpiringSoonPage() {
         {/* ================= DESKTOP TABLE (Hidden on Mobile) ================= */}
         <div className="hidden md:block bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs">
+            <table className="w-full min-w-[900px] text-left text-xs">
               <thead>
                 <tr className="border-b border-slate-100 text-slate-400 uppercase tracking-wider font-semibold">
                   <th className="py-3 px-3">Customer</th>
                   <th className="py-3 px-3">Phone</th>
                   <th className="py-3 px-3">Expires</th>
                   <th className="py-3 px-3">Remaining</th>
-                  <th className="py-3 px-3 text-right">Actions</th>
+                  <th className="w-[340px] py-3 px-3 text-right">Actions</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
@@ -126,11 +126,26 @@ export default function ExpiringSoonPage() {
                       <td className="py-4 px-3">
                         <StatusBadge className="bg-amber-100 text-amber-800 border-amber-200" dot>{c.badge}</StatusBadge>
                       </td>
-                      <td className="py-4 px-3 text-right space-x-2">
-                        <SendReminderButton onClick={() => { setSelectedCustomer(c); setModal("reminder"); }} />
-                        <Button size="sm" onClick={() => { setSelectedCustomer(c); setModal("renew"); }}>
-                          Renew
-                        </Button>
+                      <td className="py-4 px-3">
+                        <div className="flex items-center justify-end gap-2">
+                          <SendReminderButton
+                            className="w-[152px] shrink-0 whitespace-nowrap"
+                            onClick={() => {
+                              setSelectedCustomer(c);
+                              setModal("reminder");
+                            }}
+                          />
+                          <Button
+                            size="sm"
+                            className="w-[152px] shrink-0 whitespace-nowrap"
+                            onClick={() => {
+                              setSelectedCustomer(c);
+                              setModal("renew");
+                            }}
+                          >
+                            Renew
+                          </Button>
+                        </div>
                       </td>
                     </tr>
                   ))
