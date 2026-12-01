@@ -43,9 +43,14 @@ app.use(mongoSanitize());
 // gzip compression
 app.use(compression());
 
-// enable cors
-app.use(cors());
-app.options("*", cors());
+// enable CORS for the deployed frontend and local development
+const corsOptions = {
+  origin(origin, callback) {
+    callback(null, !origin || config.cors.allowedOrigins.includes(origin));
+  },
+};
+app.use(cors(corsOptions));
+app.options("*", cors(corsOptions));
 
 // jwt authentication
 app.use(passport.initialize());
