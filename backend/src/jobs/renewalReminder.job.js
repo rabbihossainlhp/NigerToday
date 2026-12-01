@@ -73,9 +73,10 @@ const getReminderDetails = (daysUntilExpiry, customer) => {
     };
   }
 
+  const dayUnit = daysUntilExpiry === 1 ? "day" : "days";
   return {
-    type: `${daysUntilExpiry}-days`,
-    message: `Hi ${customer.fullName}, your subscription expires in ${daysUntilExpiry} day${daysUntilExpiry === 1 ? "" : "s"} on ${expiryDate}. Please renew to keep your service running.`,
+    type: `${daysUntilExpiry}-${dayUnit}`,
+    message: `Hi ${customer.fullName}, your subscription expires in ${daysUntilExpiry} ${dayUnit} on ${expiryDate}. Please renew to keep your service running.`,
   };
 };
 
@@ -86,14 +87,20 @@ async function runRenewalReminderJob(now = new Date()) {
   }).select("_id fullName email expiresAt");
 
   let sentCount = 0;
+  let eligibleCount = 0;
+  let duplicateSkipCount = 0;
 
   for (const customer of customers) {
     const daysUntilExpiry = getDaysUntilExpiry(customer.expiresAt, now);
     if (!REMINDER_DAYS.includes(daysUntilExpiry) && daysUntilExpiry !== -1) continue;
 
+    eligibleCount += 1;
     const reminder = getReminderDetails(daysUntilExpiry, customer);
     const log = await claimReminder(customer, reminder.type, now);
-    if (!log) continue;
+    if (!log) {
+      duplicateSkipCount += 1;
+      continue;
+    }
 
     try {
       const delivery = await sendReminderEmail(customer.email, reminder.message);
@@ -125,7 +132,9 @@ async function runRenewalReminderJob(now = new Date()) {
     }
   }
 
-  logger.info(`Renewal reminder job finished. Emails sent: ${sentCount}`);
+  logger.info(
+    `Renewal reminder job finished. Eligible: ${eligibleCount}, duplicate skips: ${duplicateSkipCount}, emails accepted: ${sentCount}`,
+  );
   return sentCount;
 }
 
