@@ -3628,3 +3628,44 @@
 [[32minfo[39m] OPTIONS /api/v1/users/self/in 204 - 0.218 ms
 [[32minfo[39m] GET /api/v1/users/self/in 200 - 101.269 ms
 [[32minfo[39m] GET /api/v1/users/self/in 200 - 119.107 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/logout 204 - 0.394 ms
+[[32minfo[39m] POST /api/v1/auth/logout 200 - 111.882 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/login 204 - 0.502 ms
+[[31merror[39m] Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (/home/rabbi/_Dev_Folder/NigerToday/backend/src/services/auth.service.js:12:11)
+    at async /home/rabbi/_Dev_Folder/NigerToday/backend/src/controllers/auth.controller.js:69:16
+[[31merror[39m] POST /api/v1/auth/login 401 - 124.190 ms - message: Incorrect email or password
+[[32minfo[39m] OPTIONS /api/v1/auth/forgot-password 204 - 0.226 ms
+[[32minfo[39m] POST /api/v1/auth/forgot-password 200 - 4248.746 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/verify-email 204 - 0.231 ms
+[[32minfo[39m] POST /api/v1/auth/verify-email 200 - 167.719 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/reset-password 204 - 0.375 ms
+[[32minfo[39m] POST /api/v1/auth/reset-password 200 - 277.796 ms
+[[32minfo[39m] OPTIONS /api/v1/auth/login 204 - 0.324 ms
+[[32minfo[39m] POST /api/v1/auth/login 200 - 9278.976 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.382 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.190 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.187 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 2585.066 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 6463.233 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 8065.934 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b138130fb4a8fdb51be6967 204 - 0.206 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b138130fb4a8fdb51be6967 204 - 0.274 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b138130fb4a8fdb51be6967 200 - 865.151 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b138130fb4a8fdb51be6967 200 - 1909.954 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 10.063 ms
+[[32minfo[39m] OPTIONS /api/v1/dashboard/stats 204 - 0.437 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 239.516 ms
+[[32minfo[39m] GET /api/v1/dashboard/stats 200 - 593.214 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 0.719 ms
+[[31merror[39m] POST /api/v1/customer/create 400 - 128.250 ms - message: -
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 0.620 ms
+[[32minfo[39m] POST /api/v1/customer/create 201 - 155.417 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/new 204 - 0.376 ms
+[[32minfo[39m] POST /api/v1/renewals/new 201 - 218.065 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 2.068 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 130.376 ms
