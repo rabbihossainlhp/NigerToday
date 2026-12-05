@@ -38,6 +38,7 @@ async function sendRequest(path, options, includeAuth) {
 
   const response = await fetch(`${API_BASE_URL}${path}`, {
     ...options,
+    cache: options.cache || "no-store",
     headers,
     body,
   });

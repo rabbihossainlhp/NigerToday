@@ -71,7 +71,7 @@ export default function SettingsPage() {
 
   return (
     <DashboardLayout>
-      <main className="flex-1 p-4 pb-24 sm:p-6 md:p-8 md:pb-8 space-y-6 overflow-y-auto max-w-4xl">
+      <main className="min-h-0 min-w-0 flex-1 p-4 pb-24 sm:p-6 md:p-8 md:pb-8 space-y-6 overflow-y-auto max-w-4xl scrollbar-hide">
         <div>
           <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">Settings</h1>
           <p className="text-xs text-slate-500 mt-1">Manage your account and password.</p>

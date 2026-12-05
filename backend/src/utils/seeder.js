@@ -5,8 +5,8 @@ const { User } = require("../models");
 const usersData = [
 
   {
-    fullName: "Hayat Hossain",
-    email: "rabbihossain872006+1@gmail.com",
+    fullName: "Sahadat Hossain",
+    email: "rabbihossainlhp@gmail.com",
     phoneNumber: "01735566789",
     password: "$2a$08$58Hf6zz/8PDpTwBsOnf6H.gUB7gvsS1uJedkygC/WaROeOnnFdoX2",
     role: "admin",

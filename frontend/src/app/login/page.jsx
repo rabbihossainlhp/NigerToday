@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Button from "@/components/ui/Button";
@@ -55,6 +56,8 @@ export default function LoginPage() {
             alt="Dashboard Background"
             fill
             priority
+            loading="eager"
+            sizes="(min-width: 1024px) 50vw, 100vw"
             className="object-cover object-center blur-[1px] opacity-100 "
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30" />
@@ -67,6 +70,8 @@ export default function LoginPage() {
               src={LOGO_SRC}
               alt="NigerToday TV Logo"
               fill
+              loading="eager"
+              sizes="160px"
               className="object-contain object-left"
             />
           </div>
@@ -116,6 +121,8 @@ export default function LoginPage() {
               src={LOGO_SRC}
               alt="NigerToday TV Logo"
               fill
+              loading="eager"
+              sizes="96px"
               className="object-contain object-left"
             />
           </div>
@@ -172,9 +179,9 @@ export default function LoginPage() {
             </div>
 
             <div className="flex justify-end">
-              <a href="#" className="text-xs font-semibold text-indigo-600 hover:text-indigo-500">
+              <Link href="/forgot-password" className="text-xs font-semibold text-indigo-600 hover:text-indigo-500">
                 Forgot password?
-              </a>
+              </Link>
             </div>
 
             {error && <p className="text-sm text-rose-600">{error}</p>}

@@ -30,6 +30,30 @@ export const authService = {
     return user;
   },
 
+  forgotPassword(email) {
+    return apiRequest(
+      "/auth/forgot-password",
+      { method: "POST", body: { email }, auth: false },
+      false,
+    );
+  },
+
+  verifyPasswordResetCode(email, code) {
+    return apiRequest(
+      "/auth/verify-email",
+      { method: "POST", body: { email, code }, auth: false },
+      false,
+    );
+  },
+
+  resetPassword(email, password) {
+    return apiRequest(
+      "/auth/reset-password",
+      { method: "POST", body: { email, password }, auth: false },
+      false,
+    );
+  },
+
   async logout() {
     const refreshToken = getAuth()?.refreshToken;
     try {
