@@ -3669,3 +3669,47 @@
 [[32minfo[39m] POST /api/v1/renewals/new 201 - 218.065 ms
 [[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 2.068 ms
 [[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 130.376 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 11.812 ms
+[[32minfo[39m] POST /api/v1/customer/create 201 - 212.437 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/new 204 - 1.416 ms
+[[32minfo[39m] POST /api/v1/renewals/new 201 - 187.504 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.198 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 93.434 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b1387b47e132836bde2c1a7 204 - 0.269 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/customer/6b1387b47e132836bde2c1a7 204 - 0.331 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b1387b47e132836bde2c1a7 200 - 132.657 ms
+[[32minfo[39m] GET /api/v1/renewals/customer/6b1387b47e132836bde2c1a7 200 - 150.476 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/6b1387b47e132836bde2c1a7 204 - 1.721 ms
+[[32minfo[39m] DELETE /api/v1/customer/6b1387b47e132836bde2c1a7 200 - 354.077 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 0.336 ms
+[[32minfo[39m] POST /api/v1/customer/create 201 - 138.539 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/new 204 - 0.222 ms
+[[32minfo[39m] POST /api/v1/renewals/new 201 - 178.508 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.259 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 96.359 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/create 204 - 1.087 ms
+[[32minfo[39m] POST /api/v1/customer/create 201 - 175.162 ms
+[[32minfo[39m] OPTIONS /api/v1/renewals/new 204 - 0.303 ms
+[[32minfo[39m] POST /api/v1/renewals/new 201 - 180.091 ms
+[[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.363 ms
+[[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 103.081 ms
