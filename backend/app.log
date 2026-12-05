@@ -3713,3 +3713,11 @@
 [[32minfo[39m] POST /api/v1/renewals/new 201 - 180.091 ms
 [[32minfo[39m] OPTIONS /api/v1/customer/customers-list?page=1&limit=1000 204 - 0.363 ms
 [[32minfo[39m] GET /api/v1/customer/customers-list?page=1&limit=1000 200 - 103.081 ms
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server
+[[32minfo[39m] Connected to MongoDB
+[[32minfo[39m] Renewal reminder job scheduled daily at 09:00 Asia/Dhaka
+[[32minfo[39m] Listening to ip http://192.168.0.111:3001
+[[32minfo[39m] Connected to email server

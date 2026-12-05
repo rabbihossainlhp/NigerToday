@@ -2,11 +2,11 @@
   "crons": [
     {
       "path": "/api/v1/cron/renewal-reminders",
-      "schedule": "42 3 * * *"
+      "schedule": "52 3 * * *"
     },
         {
       "path": "/api/v1/cron/renewal-reminders",
-      "schedule": "50 3 * * *"
+      "schedule": "55 3 * * *"
     }
   ]
 }
